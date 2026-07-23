@@ -1,0 +1,57 @@
+[
+  { 
+    "id": 1, 
+    "club": "Inter Miami"
+    
+  }, 
+  { 
+    "id": 2, 
+    "club": "Al Nassr"
+    
+  },
+    {
+    "id": 3,
+    "club": "Real Madrid"
+   
+  },
+  {
+    "id": 4,
+    "club": "Manchester City"
+    
+  },
+  {
+    "id": 5,
+    "club": "Real Madrid"
+    
+  },
+  {
+    "id": 6,
+    "club": "Real Madrid"
+  },
+  {
+    "id": 7,
+ 
+    "club": "Manchester City"
+
+  },
+  {
+    "id": 8,
+    "club": "Bayern Munich"
+    
+  },
+  {
+    "id": 9,
+    "club": "Inter Milan"
+    
+  },
+  {
+    "id": 10,
+    "club": "Liverpool"
+
+  },
+  {
+    "id": 11,
+    "club": "Barcelona"
+
+  }
+]
